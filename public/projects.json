@@ -1,0 +1,14 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "project title",
+      "description": "project description",
+      "tags": ["tags"],
+      "image": "https://jeffersonrj14.com/og.png",
+      "githubUrl": "https://github.com/jeffersonrj14/test",
+      "liveUrl": "https://jeffersonrj14.com",
+      "featured": true
+    }
+  ]
+}
